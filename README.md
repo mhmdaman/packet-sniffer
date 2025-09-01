@@ -1,2 +1,2 @@
-# packet-sniffer
-A web-based packet sniffer tool using Python (Scapy + Flask) that captures and displays live network traffic details with start/stop control via a simple frontend.
+PACKET-SNIFFER
+Your project is a web-based packet sniffer tool built using Python (Scapy) and Flask, with a simple HTML/JavaScript frontend for visualization. It captures live network traffic and extracts key details such as timestamp, source and destination IP addresses, protocols (TCP/UDP/DNS), and DNS queries, displaying them in a user-friendly dashboard. The tool includes start and stop controls to let users manage packet capture sessions easily, making it a lightweight, interactive solution for learning, monitoring, and analyzing network activity in real time.
